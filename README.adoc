@@ -3,20 +3,20 @@
 // 2. Update the issues link in Contributing section in the readme file
 // 3. Update the discussion link in config.yml file in .github/ISSUE_TEMPLATE directory
 
-= AER_01 (Teragrep syslog bridge for Microsoft Azure EventHub)
+= AER_01 (Teragrep syslog bridge for Microsoft Azure Event Hub)
 
 // Add a short description of your project. Tell what your project does and what it's used for.
 
-Allows conversion of Microsoft Azure EventHub events to Syslog messages and sending them to a RELP server.
+This project allows conversion of Microsoft Azure Event Hub events to syslog messages and sending them to a RELP server.
 Additional processing of the events can be performed based on the `resourceId` of the event and an assigned `Plugin`.
 
 == Features
 
 // List your project's features
-* Receives events from Microsoft Azure EventHub by registering itself as an EventProcessorClient.
-* Converts said events to Syslog format.
-* Allows sending said Syslog-formatted messages to a RELP server.
-* Allows the usage of a certificate from Microsoft Azure KeyVault for TLS encryption.
+* Receives events from a Microsoft Azure Event Hub by registering itself as an EventProcessorClient.
+* Converts said events to syslog format.
+* Allows sending said syslog-formatted messages to a RELP server.
+* Allows the usage of a certificate from Microsoft Azure Key Vault for TLS encryption.
 * Provides an HTTP endpoint for Prometheus metrics (`/metrics`).
 * Defaults to using the https://github.com/teragrep/nlf_01[NLF_01] plugin, and falls back to the default plugin implementation if an EventType is not recognized.
 * https://github.com/teragrep/akv_01[AKV_01] library exists for additional syslog message processing based on the `resourceId` field, but is not used in AER_01.
