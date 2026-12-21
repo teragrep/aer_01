@@ -312,6 +312,8 @@
             <exclude>eclipse-java-formatter.xml</exclude>
             <!-- pom -->
             <exclude>pom.xml</exclude>
+            <!-- sysusers.d resource -->
+            <exclude>src/main/resources/srv-aer_01.conf</exclude>
           </excludes>
         </configuration>
         <executions>
