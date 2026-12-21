@@ -47,8 +47,8 @@
           <name>${project.groupId}-${project.artifactId}</name>
           <version>${project.version}</version>
           <release>${env.BUILD_ID}</release>
-          <license>Proprietary</license>
-          <distribution>Teragrep bos_01</distribution>
+          <license>AGPL-3.0-or-later</license>
+          <distribution>teragrep Log Management Suite</distribution>
           <vendor>https://teragrep.com/</vendor>
           <packager>Teragrep &lt;servicedesk@teragrep.com&gt;</packager>
           <group>Teragrep/aer_01</group>
