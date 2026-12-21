@@ -1,6 +1,6 @@
 /*
  * Teragrep syslog bridge for Microsoft Azure EventHub
- * Copyright (C) 2023-2025 Suomen Kanuuna Oy
+ * Copyright (C) 2023-2026 Suomen Kanuuna Oy
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -24,7 +24,15 @@
  * of the requirements of the GNU Affero GPL version 3 as long as this Program
  * is the same Program as licensed from Suomen Kanuuna Oy without any additional
  * modifications.
+
+ * The licensors reserve the right to revoke any or all additional
+ * permissions granted under this section, with immediate effect
+ * upon written notice to the affected licensee.
  *
+ * Upon such revocation, the affected licensee shall retain all
+ * rights granted under the GNU Affero General Public License
+ * version 3, without the benefit of the revoked additional permissions.
+
  * Supplemented terms under GNU Affero General Public License version 3
  * section 7
  *
