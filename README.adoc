@@ -7,13 +7,13 @@
 
 // Add a short description of your project. Tell what your project does and what it's used for.
 
-Allows conversion of Microsoft Azure EventHub events to syslog messages and sending them to a RELP server.
+This project allows conversion of Microsoft Azure EventHub events to syslog messages and sending them to a RELP server.
 Additional processing of the events can be performed based on the `resourceId` of the event and an assigned `Plugin`.
 
 == Features
 
 // List your project's features
-* Receives events from Microsoft Azure EventHub by registering itself as an EventProcessorClient.
+* Receives events from a Microsoft Azure EventHub by registering itself as an EventProcessorClient.
 * Converts said events to syslog format.
 * Allows sending said syslog-formatted messages to a RELP server.
 * Allows the usage of a certificate from Microsoft Azure KeyVault for TLS encryption.
